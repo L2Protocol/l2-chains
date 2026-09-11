@@ -1,81 +1,141 @@
 [
-    {
-        "name": "L2 Protocol",
-        "nativeCurrencyName": "L2P",
-        "nativeCurrencySymbol": "L2P",
-        "nativeCurrencyDecimals": 18,
-        "rpcUrls": [ 
-            {
-                "url": "https://rpc.l2protocol.com",
-                "isPrimary": true
-            }
-         ],
-        "blockExplorers": [
-            {
-                "name": "L2PScan",
-                "url": "https://l2pscan.com",
-                "isPrimary": true
-            }
-        ],
-        "chainImageUrl": "https://static.l2protocol.com/images/icon.svg",
-        "chainId": 12216,
-        "isActive": true,
-        "contracts": [
-            {
-                "name": "validatorSet",
-                "address": "0x0000000000000000000000000000000000001000",
-                "createdAtBlock": 0,
-                "abi": true
-            },
-            {
-                "name": "slashIndicator",
-                "address": "0x0000000000000000000000000000000000001001",
-                "createdAtBlock": 0,
-                "abi": false                
-            },
-            {
-                "name": "systemReward",
-                "address": "0x0000000000000000000000000000000000001002",
-                "createdAtBlock": 0,
-                "abi": false
-            },
-            {
-                "name": "govHub",
-                "address": "0x0000000000000000000000000000000000001007",
-                "createdAtBlock": 0,
-                "abi": true
-            },
-            {
-                "name": "stakeHub",
-                "address": "0x0000000000000000000000000000000000002002",
-                "createdAtBlock": 0,
-                "abi": true                
-            },
-            {
-                "name": "blsPrecompile",
-                "address": "0x0000000000000000000000000000000000000066",
-                "createdAtBlock": 0,
-                "abi": false                
-            },
-            {
-                "name": "stakeCredit",
-                "address": "0x0000000000000000000000000000000000002003",
-                "createdAtBlock": 0,
-                "abi": true                
-            },
-            {
-                "name": "governor",
-                "address": "0x0000000000000000000000000000000000002004",
-                "createdAtBlock": 0,
-                "abi": true
-            },
-            {
-                "name": "timelock",
-                "address": "0x0000000000000000000000000000000000002006",
-                "createdAtBlock": 0,
-                "abi": false
-            }
-        ],
-        "isTestnet": false
-    }
+  {
+    "name": "L2 Protocol",
+    "nativeCurrencyName": "L2P",
+    "nativeCurrencySymbol": "L2P",
+    "nativeCurrencyDecimals": 18,
+    "rpcUrls": [
+      {
+        "url": "https://rpc.l2protocol.com",
+        "isPrimary": true
+      }
+    ],
+    "blockExplorers": [
+      {
+        "name": "L2PScan",
+        "url": "https://l2pscan.com",
+        "isPrimary": true
+      }
+    ],
+    "chainImageUrl": "https://static.l2protocol.com/images/icon.svg",
+    "chainId": 12216,
+    "isActive": true,
+    "contracts": [
+      {
+        "name": "validatorSet",
+        "address": "0x0000000000000000000000000000000000001000",
+        "createdAtBlock": 0,
+        "abi": true
+      },
+      {
+        "name": "slashIndicator",
+        "address": "0x0000000000000000000000000000000000001001",
+        "createdAtBlock": 0,
+        "abi": false
+      },
+      {
+        "name": "systemReward",
+        "address": "0x0000000000000000000000000000000000001002",
+        "createdAtBlock": 0,
+        "abi": false
+      },
+      {
+        "name": "govHub",
+        "address": "0x0000000000000000000000000000000000001007",
+        "createdAtBlock": 0,
+        "abi": true
+      },
+      {
+        "name": "stakeHub",
+        "address": "0x0000000000000000000000000000000000002002",
+        "createdAtBlock": 0,
+        "abi": true
+      },
+      {
+        "name": "blsPrecompile",
+        "address": "0x0000000000000000000000000000000000000066",
+        "createdAtBlock": 0,
+        "abi": false
+      },
+      {
+        "name": "stakeCredit",
+        "address": "0x0000000000000000000000000000000000002003",
+        "createdAtBlock": 0,
+        "abi": true
+      },
+      {
+        "name": "governor",
+        "address": "0x0000000000000000000000000000000000002004",
+        "createdAtBlock": 0,
+        "abi": true
+      },
+      {
+        "name": "timelock",
+        "address": "0x0000000000000000000000000000000000002006",
+        "createdAtBlock": 0,
+        "abi": false
+      },
+      {
+        "name": "ensRegistry",
+        "address": "0x00000000000C2E074eC69A0dFb2997BA6C7d2e1e",
+        "createdAtBlock": 0,
+        "abi": true
+      },
+      {
+        "name": "ensRoot",
+        "address": "0x92caeae5453ca0d2b3fe16fd494f49ce80546b81",
+        "createdAtBlock": 132903,
+        "abi": false
+      },
+      {
+        "name": "ensBaseRegistrar",
+        "address": "0x5c7fa9554bb211cead2c260c7ddf4fde98816233",
+        "createdAtBlock": 132903,
+        "abi": true
+      },
+      {
+        "name": "ensReverseRegistrar",
+        "address": "0xc3639728bf155440fb87ca52738d7349a263f07e",
+        "createdAtBlock": 132903,
+        "abi": true
+      },
+      {
+        "name": "ensDefaultReverseRegistrar",
+        "address": "0x13bbb6a7fafb193f11321d3aef2eb4fd439d8857",
+        "createdAtBlock": 132903,
+        "abi": false
+      },
+      {
+        "name": "ensPriceOracle",
+        "address": "0x1925e27f93c1b23b3b65d4ef37ce2b34413a89f5",
+        "createdAtBlock": 132903,
+        "abi": true
+      },
+      {
+        "name": "ensRegistrarController",
+        "address": "0x04504a90ce0c0408a18400fd72bf7d54bf100c9a",
+        "createdAtBlock": 132903,
+        "abi": true
+      },
+      {
+        "name": "ensPublicResolver",
+        "address": "0x8cde9d650ba10f5a353ca5ced2c76a3f76a4a1a4",
+        "createdAtBlock": 132903,
+        "abi": true
+      },
+      {
+        "name": "ensBatchGatewayProvider",
+        "address": "0x421e50dabf805ed1a8d93e885afebd30a22e7a0d",
+        "createdAtBlock": 132903,
+        "abi": false
+      },
+      {
+        "name": "ensUniversalResolver",
+        "address": "0x6cdc8926426922da93dced4fd0d76a27b25941bb",
+        "createdAtBlock": 132903,
+        "abi": true
+      }
+    ],
+    "isTestnet": false
+  }
 ]
