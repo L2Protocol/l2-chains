@@ -3,96 +3,36 @@
     "type": "constructor",
     "inputs": [
       {
-        "name": "_base",
-        "type": "address",
-        "internalType": "contract BaseRegistrarImplementation"
+        "name": "_rentPrices",
+        "type": "uint256[]",
+        "internalType": "uint256[]"
       },
       {
-        "name": "_prices",
-        "type": "address",
-        "internalType": "contract IPriceOracle"
-      },
-      {
-        "name": "_minCommitmentAge",
+        "name": "_startPremium",
         "type": "uint256",
         "internalType": "uint256"
       },
       {
-        "name": "_maxCommitmentAge",
+        "name": "totalDays",
         "type": "uint256",
         "internalType": "uint256"
-      },
-      {
-        "name": "_reverseRegistrar",
-        "type": "address",
-        "internalType": "contract IReverseRegistrar"
-      },
-      {
-        "name": "_defaultReverseRegistrar",
-        "type": "address",
-        "internalType": "contract IDefaultReverseRegistrar"
-      },
-      {
-        "name": "_ens",
-        "type": "address",
-        "internalType": "contract ENS"
       }
     ],
     "stateMutability": "nonpayable"
   },
   {
     "type": "function",
-    "name": "MIN_REGISTRATION_DURATION",
-    "inputs": [],
-    "outputs": [
+    "name": "decayedPremium",
+    "inputs": [
       {
-        "name": "",
+        "name": "_startPremium",
         "type": "uint256",
         "internalType": "uint256"
-      }
-    ],
-    "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "available",
-    "inputs": [
+      },
       {
-        "name": "label",
-        "type": "string",
-        "internalType": "string"
-      }
-    ],
-    "outputs": [
-      {
-        "name": "",
-        "type": "bool",
-        "internalType": "bool"
-      }
-    ],
-    "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "commit",
-    "inputs": [
-      {
-        "name": "commitment",
-        "type": "bytes32",
-        "internalType": "bytes32"
-      }
-    ],
-    "outputs": [],
-    "stateMutability": "nonpayable"
-  },
-  {
-    "type": "function",
-    "name": "commitments",
-    "inputs": [
-      {
-        "name": "",
-        "type": "bytes32",
-        "internalType": "bytes32"
+        "name": "elapsed",
+        "type": "uint256",
+        "internalType": "uint256"
       }
     ],
     "outputs": [
@@ -100,100 +40,13 @@
         "name": "",
         "type": "uint256",
         "internalType": "uint256"
-      }
-    ],
-    "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "defaultReverseRegistrar",
-    "inputs": [],
-    "outputs": [
-      {
-        "name": "",
-        "type": "address",
-        "internalType": "contract IDefaultReverseRegistrar"
-      }
-    ],
-    "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "ens",
-    "inputs": [],
-    "outputs": [
-      {
-        "name": "",
-        "type": "address",
-        "internalType": "contract ENS"
-      }
-    ],
-    "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "makeCommitment",
-    "inputs": [
-      {
-        "name": "registration",
-        "type": "tuple",
-        "internalType": "struct IETHRegistrarController.Registration",
-        "components": [
-          {
-            "name": "label",
-            "type": "string",
-            "internalType": "string"
-          },
-          {
-            "name": "owner",
-            "type": "address",
-            "internalType": "address"
-          },
-          {
-            "name": "duration",
-            "type": "uint256",
-            "internalType": "uint256"
-          },
-          {
-            "name": "secret",
-            "type": "bytes32",
-            "internalType": "bytes32"
-          },
-          {
-            "name": "resolver",
-            "type": "address",
-            "internalType": "address"
-          },
-          {
-            "name": "data",
-            "type": "bytes[]",
-            "internalType": "bytes[]"
-          },
-          {
-            "name": "reverseRecord",
-            "type": "uint8",
-            "internalType": "uint8"
-          },
-          {
-            "name": "referrer",
-            "type": "bytes32",
-            "internalType": "bytes32"
-          }
-        ]
-      }
-    ],
-    "outputs": [
-      {
-        "name": "commitment",
-        "type": "bytes32",
-        "internalType": "bytes32"
       }
     ],
     "stateMutability": "pure"
   },
   {
     "type": "function",
-    "name": "maxCommitmentAge",
+    "name": "endValue",
     "inputs": [],
     "outputs": [
       {
@@ -206,159 +59,46 @@
   },
   {
     "type": "function",
-    "name": "minCommitmentAge",
-    "inputs": [],
-    "outputs": [
-      {
-        "name": "",
-        "type": "uint256",
-        "internalType": "uint256"
-      }
-    ],
-    "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "owner",
-    "inputs": [],
-    "outputs": [
-      {
-        "name": "",
-        "type": "address",
-        "internalType": "address"
-      }
-    ],
-    "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "prices",
-    "inputs": [],
-    "outputs": [
-      {
-        "name": "",
-        "type": "address",
-        "internalType": "contract IPriceOracle"
-      }
-    ],
-    "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "recoverFunds",
+    "name": "premium",
     "inputs": [
       {
-        "name": "_token",
-        "type": "address",
-        "internalType": "address"
-      },
-      {
-        "name": "_to",
-        "type": "address",
-        "internalType": "address"
-      },
-      {
-        "name": "_amount",
-        "type": "uint256",
-        "internalType": "uint256"
-      }
-    ],
-    "outputs": [],
-    "stateMutability": "nonpayable"
-  },
-  {
-    "type": "function",
-    "name": "register",
-    "inputs": [
-      {
-        "name": "registration",
-        "type": "tuple",
-        "internalType": "struct IETHRegistrarController.Registration",
-        "components": [
-          {
-            "name": "label",
-            "type": "string",
-            "internalType": "string"
-          },
-          {
-            "name": "owner",
-            "type": "address",
-            "internalType": "address"
-          },
-          {
-            "name": "duration",
-            "type": "uint256",
-            "internalType": "uint256"
-          },
-          {
-            "name": "secret",
-            "type": "bytes32",
-            "internalType": "bytes32"
-          },
-          {
-            "name": "resolver",
-            "type": "address",
-            "internalType": "address"
-          },
-          {
-            "name": "data",
-            "type": "bytes[]",
-            "internalType": "bytes[]"
-          },
-          {
-            "name": "reverseRecord",
-            "type": "uint8",
-            "internalType": "uint8"
-          },
-          {
-            "name": "referrer",
-            "type": "bytes32",
-            "internalType": "bytes32"
-          }
-        ]
-      }
-    ],
-    "outputs": [],
-    "stateMutability": "payable"
-  },
-  {
-    "type": "function",
-    "name": "renew",
-    "inputs": [
-      {
-        "name": "label",
+        "name": "",
         "type": "string",
         "internalType": "string"
       },
       {
-        "name": "duration",
+        "name": "expires",
         "type": "uint256",
         "internalType": "uint256"
       },
       {
-        "name": "referrer",
-        "type": "bytes32",
-        "internalType": "bytes32"
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
       }
     ],
-    "outputs": [],
-    "stateMutability": "payable"
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
   },
   {
     "type": "function",
-    "name": "renounceOwnership",
-    "inputs": [],
-    "outputs": [],
-    "stateMutability": "nonpayable"
-  },
-  {
-    "type": "function",
-    "name": "rentPrice",
+    "name": "price",
     "inputs": [
       {
-        "name": "label",
+        "name": "name",
         "type": "string",
         "internalType": "string"
+      },
+      {
+        "name": "expires",
+        "type": "uint256",
+        "internalType": "uint256"
       },
       {
         "name": "duration",
@@ -368,7 +108,7 @@
     ],
     "outputs": [
       {
-        "name": "price",
+        "name": "",
         "type": "tuple",
         "internalType": "struct IPriceOracle.Price",
         "components": [
@@ -389,13 +129,78 @@
   },
   {
     "type": "function",
-    "name": "reverseRegistrar",
+    "name": "price1Letter",
     "inputs": [],
     "outputs": [
       {
         "name": "",
-        "type": "address",
-        "internalType": "contract IReverseRegistrar"
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "price2Letter",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "price3Letter",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "price4Letter",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "price5Letter",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "startPremium",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
       }
     ],
     "stateMutability": "view"
@@ -418,260 +223,5 @@
       }
     ],
     "stateMutability": "view"
-  },
-  {
-    "type": "function",
-    "name": "transferOwnership",
-    "inputs": [
-      {
-        "name": "newOwner",
-        "type": "address",
-        "internalType": "address"
-      }
-    ],
-    "outputs": [],
-    "stateMutability": "nonpayable"
-  },
-  {
-    "type": "function",
-    "name": "valid",
-    "inputs": [
-      {
-        "name": "label",
-        "type": "string",
-        "internalType": "string"
-      }
-    ],
-    "outputs": [
-      {
-        "name": "",
-        "type": "bool",
-        "internalType": "bool"
-      }
-    ],
-    "stateMutability": "pure"
-  },
-  {
-    "type": "function",
-    "name": "withdraw",
-    "inputs": [],
-    "outputs": [],
-    "stateMutability": "nonpayable"
-  },
-  {
-    "type": "event",
-    "name": "NameRegistered",
-    "inputs": [
-      {
-        "name": "label",
-        "type": "string",
-        "indexed": false,
-        "internalType": "string"
-      },
-      {
-        "name": "labelhash",
-        "type": "bytes32",
-        "indexed": true,
-        "internalType": "bytes32"
-      },
-      {
-        "name": "owner",
-        "type": "address",
-        "indexed": true,
-        "internalType": "address"
-      },
-      {
-        "name": "baseCost",
-        "type": "uint256",
-        "indexed": false,
-        "internalType": "uint256"
-      },
-      {
-        "name": "premium",
-        "type": "uint256",
-        "indexed": false,
-        "internalType": "uint256"
-      },
-      {
-        "name": "expires",
-        "type": "uint256",
-        "indexed": false,
-        "internalType": "uint256"
-      },
-      {
-        "name": "referrer",
-        "type": "bytes32",
-        "indexed": false,
-        "internalType": "bytes32"
-      }
-    ],
-    "anonymous": false
-  },
-  {
-    "type": "event",
-    "name": "NameRenewed",
-    "inputs": [
-      {
-        "name": "label",
-        "type": "string",
-        "indexed": false,
-        "internalType": "string"
-      },
-      {
-        "name": "labelhash",
-        "type": "bytes32",
-        "indexed": true,
-        "internalType": "bytes32"
-      },
-      {
-        "name": "cost",
-        "type": "uint256",
-        "indexed": false,
-        "internalType": "uint256"
-      },
-      {
-        "name": "expires",
-        "type": "uint256",
-        "indexed": false,
-        "internalType": "uint256"
-      },
-      {
-        "name": "referrer",
-        "type": "bytes32",
-        "indexed": false,
-        "internalType": "bytes32"
-      }
-    ],
-    "anonymous": false
-  },
-  {
-    "type": "event",
-    "name": "OwnershipTransferred",
-    "inputs": [
-      {
-        "name": "previousOwner",
-        "type": "address",
-        "indexed": true,
-        "internalType": "address"
-      },
-      {
-        "name": "newOwner",
-        "type": "address",
-        "indexed": true,
-        "internalType": "address"
-      }
-    ],
-    "anonymous": false
-  },
-  {
-    "type": "error",
-    "name": "CommitmentNotFound",
-    "inputs": [
-      {
-        "name": "commitment",
-        "type": "bytes32",
-        "internalType": "bytes32"
-      }
-    ]
-  },
-  {
-    "type": "error",
-    "name": "CommitmentTooNew",
-    "inputs": [
-      {
-        "name": "commitment",
-        "type": "bytes32",
-        "internalType": "bytes32"
-      },
-      {
-        "name": "minimumCommitmentTimestamp",
-        "type": "uint256",
-        "internalType": "uint256"
-      },
-      {
-        "name": "currentTimestamp",
-        "type": "uint256",
-        "internalType": "uint256"
-      }
-    ]
-  },
-  {
-    "type": "error",
-    "name": "CommitmentTooOld",
-    "inputs": [
-      {
-        "name": "commitment",
-        "type": "bytes32",
-        "internalType": "bytes32"
-      },
-      {
-        "name": "maximumCommitmentTimestamp",
-        "type": "uint256",
-        "internalType": "uint256"
-      },
-      {
-        "name": "currentTimestamp",
-        "type": "uint256",
-        "internalType": "uint256"
-      }
-    ]
-  },
-  {
-    "type": "error",
-    "name": "DurationTooShort",
-    "inputs": [
-      {
-        "name": "duration",
-        "type": "uint256",
-        "internalType": "uint256"
-      }
-    ]
-  },
-  {
-    "type": "error",
-    "name": "InsufficientValue",
-    "inputs": []
-  },
-  {
-    "type": "error",
-    "name": "MaxCommitmentAgeTooHigh",
-    "inputs": []
-  },
-  {
-    "type": "error",
-    "name": "MaxCommitmentAgeTooLow",
-    "inputs": []
-  },
-  {
-    "type": "error",
-    "name": "NameNotAvailable",
-    "inputs": [
-      {
-        "name": "name",
-        "type": "string",
-        "internalType": "string"
-      }
-    ]
-  },
-  {
-    "type": "error",
-    "name": "ResolverRequiredForReverseRecord",
-    "inputs": []
-  },
-  {
-    "type": "error",
-    "name": "ResolverRequiredWhenDataSupplied",
-    "inputs": []
-  },
-  {
-    "type": "error",
-    "name": "UnexpiredCommitmentExists",
-    "inputs": [
-      {
-        "name": "commitment",
-        "type": "bytes32",
-        "internalType": "bytes32"
-      }
-    ]
   }
 ]
