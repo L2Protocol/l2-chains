@@ -84,61 +84,61 @@
       {
         "name": "ensRoot",
         "address": "0x92caeae5453ca0d2b3fe16fd494f49ce80546b81",
-        "createdAtBlock": 5052,
+        "createdAtBlock": 5111,
         "abi": false
       },
       {
         "name": "ensBaseRegistrar",
         "address": "0x5c7fa9554bb211cead2c260c7ddf4fde98816233",
-        "createdAtBlock": 5053,
+        "createdAtBlock": 5111,
         "abi": true
       },
       {
         "name": "ensReverseRegistrar",
         "address": "0xc3639728bf155440fb87ca52738d7349a263f07e",
-        "createdAtBlock": 5053,
+        "createdAtBlock": 5111,
         "abi": true
       },
       {
         "name": "ensDefaultReverseRegistrar",
         "address": "0x13bbb6a7fafb193f11321d3aef2eb4fd439d8857",
-        "createdAtBlock": 5053,
+        "createdAtBlock": 5111,
         "abi": false
       },
       {
         "name": "ensUsdOracle",
         "address": "0x1925e27f93c1b23b3b65d4ef37ce2b34413a89f5",
-        "createdAtBlock": 5053,
+        "createdAtBlock": 5111,
         "abi": true
       },
       {
         "name": "ensPriceOracle",
-        "address": "0x04504a90ce0c0408a18400fd72bf7d54bf100c9a",
-        "createdAtBlock": 5053,
+        "address": "0x8cde9d650ba10f5a353ca5ced2c76a3f76a4a1a4",
+        "createdAtBlock": 5111,
         "abi": true
       },
       {
         "name": "ensRegistrarController",
-        "address": "0x8cde9d650ba10f5a353ca5ced2c76a3f76a4a1a4",
-        "createdAtBlock": 5053,
+        "address": "0xa41e40767a58c47cb168a81a662c3e5fca4cdefd",
+        "createdAtBlock": 5111,
         "abi": true
       },
       {
         "name": "ensPublicResolver",
-        "address": "0xa41e40767a58c47cb168a81a662c3e5fca4cdefd",
-        "createdAtBlock": 5053,
+        "address": "0x0ff22ab6be3228013c90776bea9d14212361e2cd",
+        "createdAtBlock": 5111,
         "abi": true
       },
       {
         "name": "ensBatchGatewayProvider",
-        "address": "0x6cdc8926426922da93dced4fd0d76a27b25941bb",
-        "createdAtBlock": 5053,
+        "address": "0x9e49b6b69b875d58859568877c87a4f7a1599166",
+        "createdAtBlock": 5111,
         "abi": true
       },
       {
         "name": "ensUniversalResolver",
-        "address": "0x9e49b6b69b875d58859568877c87a4f7a1599166",
-        "createdAtBlock": 5053,
+        "address": "0xddbfee9dc6f504de37adb279f7165f22a75b2711",
+        "createdAtBlock": 5111,
         "abi": true
       }
     ],
